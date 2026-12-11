@@ -16,7 +16,11 @@ Full-stack developer building web apps with **Laravel**, **Vue**, **React** and 
 
 A **full-time remote** role as a full-stack developer (PHP / Laravel with Vue or React), or as an Android developer (Kotlin).
 
-## Featured projects
+## All projects
+
+Every public project, grouped by type. Live demos run on GitHub Pages. The same list with search and filters: [github.bulud.site](https://github.bulud.site).
+
+### Web apps
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -24,12 +28,46 @@ A **full-time remote** role as a full-stack developer (PHP / Laravel with Vue or
 | [**Slotbook**](https://github.com/ziso96/slotbook) | Online booking for barbershops and salons, with a web installer | PHP · MySQL |
 | [**bulud Note**](https://github.com/ziso96/bulud-note) | End-to-end encrypted notes: the server never sees the text | PHP · SQLite · Web Crypto |
 | [**bulud Li.nk**](https://github.com/ziso96/bulud-link) | URL shortener with passwords, expiry, click limits and private click analytics | PHP · SQLite · JavaScript |
-| [**Jelly Pop**](https://github.com/ziso96/jellypop) | Casual puzzle game for Android with a hand-made Canvas engine ([project page](https://ziso96.github.io/jellypop/)) | Kotlin · Android SDK · AdMob |
-| [**CS2 Panel**](https://github.com/ziso96/cs2-panel) | Second-screen live stats dashboard for Counter-Strike 2 (official Game State Integration) | C# · JavaScript · PowerShell |
-| [**ui-components v2**](https://github.com/ziso96/ui-components-v2) | 33 accessible, framework-free UI components with tests ([demo](https://ziso96.github.io/ui-components-v2/)) | JavaScript · CSS · Vitest |
-| [**az-number-words**](https://github.com/ziso96/az-number-words) | Numbers and money amounts in Azerbaijani words, TypeScript and [PHP](https://github.com/ziso96/php-az-number-words) versions | TypeScript · PHP · CI |
 
-More: [Web Toolbox](https://github.com/ziso96/web-toolbox) (7 browser tools, [demo](https://ziso96.github.io/web-toolbox/)) · [Kvadrat agency site](https://github.com/ziso96/kvadrat-site) ([demo](https://ziso96.github.io/kvadrat-site/)) · [ui-components v1](https://github.com/ziso96/ui-components) · every project with filters and search: [github.bulud.site](https://github.bulud.site)
+### Desktop and mobile
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**CS2 Panel**](https://github.com/ziso96/cs2-panel) | Second-screen live stats dashboard for Counter-Strike 2 (official Game State Integration) | C# · JavaScript · PowerShell |
+| [**Jelly Pop**](https://github.com/ziso96/jellypop) | Casual puzzle game for Android with a hand-made Canvas engine · [project page](https://ziso96.github.io/jellypop/) | Kotlin · Android SDK · AdMob |
+
+### Libraries
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**az-number-words**](https://github.com/ziso96/az-number-words) | Numbers and money amounts in Azerbaijani words · [demo](https://ziso96.github.io/az-number-words/) | TypeScript · Vitest · CI |
+| [**php-az-number-words**](https://github.com/ziso96/php-az-number-words) | The same library for PHP, installable with Composer | PHP · PHPUnit · CI |
+
+### UI components
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**ui-components v2**](https://github.com/ziso96/ui-components-v2) | 33 accessible, framework-free UI components with tests · [demo](https://ziso96.github.io/ui-components-v2/) | JavaScript · CSS · Vitest |
+| [**ui-components**](https://github.com/ziso96/ui-components) | 16 accessible UI components and 4 sliders, with tests · [demo](https://ziso96.github.io/ui-components/) | HTML · CSS · JavaScript |
+
+### Websites
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Kvadrat**](https://github.com/ziso96/kvadrat-site) | Multi-page agency website: services, portfolio, blog, hosting plans · [demo](https://ziso96.github.io/kvadrat-site/) | HTML · CSS · JavaScript · Perl build |
+
+### Web tools
+
+| Project | What it is | Demo |
+|---|---|---|
+| [**Web Toolbox**](https://github.com/ziso96/web-toolbox) | 7 everyday browser tools in one panel, with live weather | [open](https://ziso96.github.io/web-toolbox/) |
+| [**Calculator**](https://github.com/ziso96/web-calculator) | Calculator with history, keyboard support and light/dark themes | [open](https://ziso96.github.io/web-calculator/) |
+| [**Countdown**](https://github.com/ziso96/web-countdown) | Count down to any date and time with a live display | [open](https://ziso96.github.io/web-countdown/) |
+| [**Currency converter**](https://github.com/ziso96/web-currency-converter) | Convert between AZN, USD, EUR and other currencies | [open](https://ziso96.github.io/web-currency-converter/) |
+| [**Image cropper**](https://github.com/ziso96/web-image-resizer) | Crop images in the browser and download them as PNG | [open](https://ziso96.github.io/web-image-resizer/) |
+| [**QR code generator**](https://github.com/ziso96/web-qr-generator) | QR codes for links and text, downloadable as images | [open](https://ziso96.github.io/web-qr-generator/) |
+| [**Reminders**](https://github.com/ziso96/web-reminders) | Reminders with repeats, sound and desktop notifications | [open](https://ziso96.github.io/web-reminders/) |
+| [**Timer**](https://github.com/ziso96/web-timer) | Stopwatch and timer with laps and sound alerts | [open](https://ziso96.github.io/web-timer/) |
 
 ## Tech I work with
 
