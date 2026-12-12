@@ -2,13 +2,13 @@
 
 Full-stack developer building web apps with **Laravel**, **Vue**, **React** and **TypeScript**, and native Android apps in **Kotlin**. Open to full-time remote roles.
 
-🌐 [zulfu.bulud.site](https://zulfu.bulud.site) · 🗂️ [All projects: github.bulud.site](https://github.bulud.site) · 📄 CV: [English](https://zulfu.bulud.site/ZI-CV-EN.pdf?v=20261212) · [Azerbaijani](https://zulfu.bulud.site/ZI-CV-AZ.pdf?v=20261212) · [Russian](https://zulfu.bulud.site/ZI-CV-RU.pdf?v=20261212)
+🌐 [zulfu.bulud.site](https://zulfu.bulud.site) · 🗂️ [All projects: github.bulud.site](https://github.bulud.site) · 📄 CV: [English](https://zulfu.bulud.site/ZI-CV-EN.pdf?v=20261212d) · [Azerbaijani](https://zulfu.bulud.site/ZI-CV-AZ.pdf?v=20261212d) · [Russian](https://zulfu.bulud.site/ZI-CV-RU.pdf?v=20261212d)
 
 ## About me
 
 - **10+ years** across software development, systems and network infrastructure, quality assurance and IT management.
-- Today: **full-stack developer at Synapse Eco Group Company**, building web platforms and mobile apps.
-- Before: led a college's IT department and built its digital services; worked in QA and as a systems analyst (requirements, test strategy, releases).
+- Now: **QA & systems analyst at Umanage.az** (remote, since 2021): requirements, test strategy, releases, and work on the back end and front end.
+- Before: full-stack developer at Synapse Eco Group Company (Aug–Dec 2026), building web platforms and mobile apps; led a college's IT department and built its digital services.
 - I take a product from the idea to production: database design, back end, front end, deployment, CI and support of the live system.
 - Languages: Azerbaijani, Turkish, English (technical), Russian.
 
