@@ -24,7 +24,7 @@ Every public project, grouped by type. Live demos run on GitHub Pages. The same 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**TaskFlow**](https://github.com/ziso96/taskflow) | Kanban project manager: drag-and-drop board, members, policies, 48 tests | Laravel 12 · Inertia · Vue 3 · TypeScript · Tailwind |
+| [**TaskFlow**](https://github.com/ziso96/taskflow) | Kanban project manager: drag-and-drop board, members, policies, 49 tests | Laravel 12 · Inertia · Vue 3 · TypeScript · Tailwind |
 | [**Slotbook**](https://github.com/ziso96/slotbook) | Online booking for barbershops and salons, with a web installer and a tested slot engine | PHP · MySQL |
 | [**bulud Note**](https://github.com/ziso96/bulud-note) | End-to-end encrypted notes: the server never sees the text | PHP · SQLite · Web Crypto |
 | [**bulud Li.nk**](https://github.com/ziso96/bulud-link) | URL shortener with passwords, expiry, click limits and private click analytics | PHP · SQLite · JavaScript |
