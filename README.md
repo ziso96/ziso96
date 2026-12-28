@@ -2,7 +2,7 @@
 
 Full-stack developer building web apps with **Laravel**, **Vue**, **React** and **TypeScript**, and native Android apps in **Kotlin**. Open to full-time remote roles.
 
-🌐 [zulfu.bulud.site](https://zulfu.bulud.site) · 🗂️ [All projects: github.bulud.site](https://github.bulud.site) · 📄 CV: [English](https://zulfu.bulud.site/ZI-CV-EN.pdf?v=20261228b) · [Azerbaijani](https://zulfu.bulud.site/ZI-CV-AZ.pdf?v=20261228b) · [Russian](https://zulfu.bulud.site/ZI-CV-RU.pdf?v=20261228b)
+🌐 [zulfu.bulud.site](https://zulfu.bulud.site) · 🗂️ [All projects: github.bulud.site](https://github.bulud.site) · 📄 CV: [English](https://zulfu.bulud.site/ZI-CV-EN.pdf?v=20261228c) · [Azerbaijani](https://zulfu.bulud.site/ZI-CV-AZ.pdf?v=20261228c) · [Russian](https://zulfu.bulud.site/ZI-CV-RU.pdf?v=20261228c)
 
 ## About me
 
