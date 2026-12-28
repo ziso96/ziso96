@@ -40,8 +40,14 @@ Every public project, grouped by type. Live demos run on GitHub Pages. The same 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**az-number-words**](https://github.com/ziso96/az-number-words) | Numbers and money amounts in Azerbaijani words · [demo](https://ziso96.github.io/az-number-words/) | TypeScript · Vitest · CI |
+| [**az-number-words**](https://github.com/ziso96/az-number-words) | Numbers and money amounts in Azerbaijani, English and Russian words · [demo](https://ziso96.github.io/az-number-words/) | TypeScript · Vitest · CI |
 | [**php-az-number-words**](https://github.com/ziso96/php-az-number-words) | The same library for PHP, installable with Composer | PHP · PHPUnit · CI |
+
+### WordPress plugins
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Amount in Words for WooCommerce**](https://github.com/ziso96/amount-in-words-for-woocommerce) | Writes the order total in words on order pages and emails, in Azerbaijani or English | PHP · WordPress · WooCommerce · CI |
 
 ### UI components
 
