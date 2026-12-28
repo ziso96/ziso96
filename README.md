@@ -47,7 +47,7 @@ Every public project, grouped by type. Live demos run on GitHub Pages. The same 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Amount in Words for WooCommerce**](https://github.com/ziso96/amount-in-words-for-woocommerce) | Writes the order total in words on order pages and emails, in Azerbaijani or English | PHP · WordPress · WooCommerce · CI |
+| [**Amount in Words for WooCommerce**](https://github.com/ziso96/amount-in-words-for-woocommerce) | Writes the order total in words on order pages and emails, in Azerbaijani, English or Russian | PHP · WordPress · WooCommerce · CI |
 
 ### UI components
 
